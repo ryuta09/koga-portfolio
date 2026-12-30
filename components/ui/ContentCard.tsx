@@ -20,22 +20,22 @@ export function ContentCard({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex items-center gap-4 rounded-lg border-2 border-border bg-surface p-4 transition-colors hover:border-accent/50"
+      className="group flex items-center gap-3 rounded-lg border-2 border-border bg-surface p-3 sm:gap-4 sm:p-4 transition-colors hover:border-accent/50"
     >
       {/* サムネイル */}
-      <div className="relative h-30 w-50 shrink-0 overflow-hidden rounded-md bg-border">
+      <div className="relative h-12 w-20 shrink-0 sm:h-30 sm:w-50 overflow-hidden rounded-md bg-border">
         <Image
           src={thumbnailSrc}
           alt={thumbnailAlt || title}
           fill
-          sizes="200px"
+          sizes="(min-width: 640px) 200px, 80px"
           className="object-cover"
         />
       </div>
 
       {/* テキスト */}
       <div className="flex min-w-0 flex-1 flex-col gap-1.5">
-        <p className="line-clamp-2 text-xl font-medium leading-snug text-primary group-hover:text-accent transition-colors">
+        <p className="line-clamp-3 text-base font-medium leading-snug sm:line-clamp-2 sm:text-xl text-primary group-hover:text-accent transition-colors">
           {title}
         </p>
         <time className="text-sm text-muted">{date}</time>

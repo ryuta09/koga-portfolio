@@ -74,7 +74,7 @@ export default function AboutPage() {
           </li>
           <li>
             <span className="absolute -left-1.5 mt-1.5 h-3 w-3 rounded-full bg-border" />
-            <p className="text-sm text-muted mb-1">2023年4月 — 20264月</p>
+            <p className="text-sm text-muted mb-1">2023年4月 — 2026年4月</p>
             <p className="text-lg font-medium text-primary">Webメディア運営会社</p>
             <p className="text-sm text-muted mt-0.5 text-white">コーダーとして静的なコーディングからWordPress構築、保守を担当。Next.jsを採用したメディアサイトの開発にも携わる</p>
           </li>
